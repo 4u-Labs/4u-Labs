@@ -312,7 +312,7 @@
 | Aplicação | Descrição | Repositório | Demonstração |
 | :--- | :--- | :---: | :---: |
 | **TinyLab** | Suíte com 159 Ferramentas Locais PT/EN (PDF Avançado & OCR, Imagens & Vetorização SVG, Vídeo/Legendas SRT, Excel/CSV, QR/Barras, Dev & IA Local WebGPU) — Sem Anúncios & PWA Offline | [Código](https://github.com/4u-Labs/tinylab) | [Acessar App](https://4u.ia.br/app/tinylab/) |
-| **CorteFácil Pro** | Otimizador 2D de Planos de Corte Universal (MDF, Vidros, Aço), Leitor de Rascunhos com IA & Ordem de Serviço A4 | [Código](https://github.com/4u-Labs/cortefacil) | [Acessar App](https://4u.ia.br/app/cortefacil/) |
+| **CorteFácil Pro** | Otimizador 2D PT/EN com mapa interativo, edição de peças, interface mobile, leitura de rascunhos com IA e ordem de corte A4 | [Código](https://github.com/4u-Labs/cortefacil) | [Acessar App](https://4u.ia.br/app/cortefacil/) |
 | **PowerCalc** | Calculadora Multifuncional Premium (13 Modos, 68+ Fórmulas Técnicas, Matrizes) | [Código](https://github.com/4u-Labs/powercalc) | [Acessar App](https://4u.ia.br/app/powercalc/) |
 | **UniConvert Pro** | Conversor Universal Inteligente (19 Categorias, Câmbio & Cripto ao Vivo, Grandezas de Engenharia, Comando por Voz/NLP & Extensão Chrome) | [Código](https://github.com/4u-Labs/conversor) | [Acessar App](https://4u.ia.br/app/conversor/) |
 | **FileConvert** | Suíte Universal de Conversão Local (Áudio MP3/WAV com Trimmer, Imagens em Lote com EXIF Strip & Favicon Pack, Juntar/Dividir PDF, Extração de Áudio de Vídeo, CSV↔JSON, ZIP & QR Code 100% Client-Side) | [Código](https://github.com/4u-Labs/fileconvert) | [Acessar App](https://4u.ia.br/app/fileconvert/) |
