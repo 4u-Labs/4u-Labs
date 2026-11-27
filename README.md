@@ -437,6 +437,7 @@
 | **OdontoManager Pro** | Gestão Completa para Clínicas Odontológicas, Prontuários e Agenda | SaaS 4U | [Acessar Demo](https://4u.ia.br/saas/sist/odonto/) |
 | **Pizza Pro** | Cardápio Digital, Pedidos e Gestão Integrada para Pizzarias & Delivery | SaaS 4U | [Acessar Demo](https://4u.ia.br/saas/sist/pizza/) |
 | **MotorLink** | Gestão de Oficinas Multi-Veículos (Carros, Motos, Bikes & Elétricos) com OS, Inspeção, Estoque, Agenda e PWA Offline | [Código](https://github.com/4u-Labs/motorlink) | [Acessar App](https://4u.ia.br/app/motor/) |
+| **4U SaaS** | Portal Central de Sistemas em Nuvem para Negócios Locais (Barbearia, Pizzaria, Lavanderia, Odonto, Academia, Oficinas, Agendou & Zap 24hs) | SaaS 4U | [Acessar Hub](https://4u.ia.br/saas/) |
 | **TechFlow** | Plataforma Oficial de Blog Tech com IA Integrada & Painel SEO | Portal 4U | [Acessar Portal](https://4u.ia.br/blog/) |
 | **ShortUrl** | Encurtador Oficial de Links com QR Code e Estatísticas em Tempo Real | Portal 4U | [Acessar Ferramenta](https://4u.ia.br/links.php) |
 
