@@ -415,6 +415,7 @@
 | **Super Mario Retro** | Recriação Completa do Clássico Super Mario Bros em HTML5 com Física Original, Editor de Fases e Suporte a Teclado/Gamepad | [Código](https://github.com/4u-Labs/supermario) | [Acessar App](https://4u.ia.br/app/supermario/) |
 | **Game & Watch: Mickey Mouse** | Recriação Fiel do Portátil Nintendo MC-25 (1981) em HTML5 Canvas LCD e Web Audio com Modos Game A/B, Relógio e Alarme | [Código](https://github.com/4u-Labs/mickey) | [Acessar App](https://4u.ia.br/app/mickey/) |
 | **FlashZone 4U** | Fliperama Web Retrô com +33 Clássicos do Adobe Flash em WebAssembly (Ruffle), Filtro CRT Scanlines, Tela Cheia e Carregador de `.swf` Local | [Código](https://github.com/4u-Labs/flashzone) | [Acessar App](https://4u.ia.br/app/flashzone/) |
+| **Rally-X Retro Console (1980)** | Recriação Fiel do Clássico Arcade Rally-X & New Rally-X (1980/1981) em Console Retrô CRT com Carrinhos F1 8-Direções, Cortina de Fumaça, Radar em Tempo Real, Trilha Clássica & PWA | [Código](https://github.com/4u-Labs/rallyx) | [Acessar App](https://4u.ia.br/app/rallyx/) |
 
 ### 🧩 Extensões Google Chrome & Produtividade MV3
 | Extensão | Descrição | Repositório | Chrome Web Store |
