@@ -27,6 +27,35 @@
 <table>
   <tr>
     <td colspan="2" valign="top">
+      <h3 align="center">🤟 Libras Fácil (Tutor Interativo de Libras com IA Local &amp; Ponte de Comunicação)</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Catálogo-1.713_Sinais_em_58_Trilhas-2dd4bf?style=flat-square&logoColor=black" />
+        <img src="https://img.shields.io/badge/Visão_IA-MediaPipe_100%25_Local-0ea5e9?style=flat-square" />
+        <img src="https://img.shields.io/badge/Privacidade-Zero_Cloud_%26_PWA_Offline-10b981?style=flat-square" />
+        <img src="https://img.shields.io/badge/i18n-PT--BR_%7C_EN-6d4aff?style=flat-square" />
+        <img src="https://img.shields.io/badge/Licença-AGPL--3.0-f59e0b?style=flat-square" />
+      </p>
+      <p>
+        Plataforma web gratuita, open-source e bilíngue (<b>PT-BR / EN</b>) para aprender, praticar e se comunicar em <b>Libras (Língua Brasileira de Sinais)</b> — com ilustrações didáticas, visão computacional local na webcam, tradutor com voz, biblioteca pessoal e funcionamento <b>PWA offline</b>.
+      </p>
+      <ul>
+        <li>📚 <b>1.713 Sinais em 58 Trilhas &amp; Busca Unificada:</b> Catálogo bilíngue (alfabeto, números, cotidiano, cidadania, animais, esportes, música, história e mais) com ilustrações de alta clareza, espelhamento instantâneo Destro/Canhoto, zoom e busca por sinônimos, flexões e abreviações.</li>
+        <li>📷 <b>IA 100% Local na Webcam (Zero-Cloud):</b> Rastreamento em tempo real de 21 pontos da mão e expressões faciais via <code>MediaPipe Hands &amp; Face</code> direto no navegador, com feedback dedo a dedo — nenhuma imagem ou vídeo sai do dispositivo — além de <b>Modo Sem Câmera</b>.</li>
+        <li>🗣️ <b>Ponte de Comunicação, Voz &amp; Kit de Boas-Vindas:</b> Tradutor local por texto e voz, construtor de frases, soletrador de nomes em PNG, cartilha imprimível em A4, <b>Modo Português L2 para Surdos</b> e links compartilháveis (<code>?kit=...</code>) para WhatsApp.</li>
+        <li>⭐ <b>Minha Biblioteca, Acessibilidade &amp; Suporte:</b> Favoritos e coleções personalizadas com exportação/importação JSON local, controles acessíveis, relato comunitário de sinais e modal de suporte integrado.</li>
+      </ul>
+      <p align="center">
+        <a href="https://4u.ia.br/app/libras/">
+          <img src="https://img.shields.io/badge/🤟_Acessar_Libras_Fácil_Online-2dd4bf?style=for-the-badge&logoColor=black" />
+        </a>
+        <a href="https://github.com/4u-Labs/libras">
+          <img src="https://img.shields.io/badge/📦_Código--Fonte_v2.0-11101a?style=for-the-badge&logo=github" />
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3 align="center">🧪 TinyLab (Suíte com 159 Ferramentas Web Livres, Rápidas & Privadas)</h3>
       <p align="center">
         <img src="https://img.shields.io/badge/Suíte_Completa-159_Ferramentas_Locais-bc8eff?style=flat-square" />
