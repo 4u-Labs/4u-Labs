@@ -363,6 +363,7 @@
 ### 🛡️ Segurança, Privacidade & Transparência Pública
 | Aplicação | Descrição | Repositório | Demonstração |
 | :--- | :--- | :---: | :---: |
+| **OSINT Lab** | Diretório bilíngue (PT/EN) com 374 ferramentas web ativas de inteligência em fontes abertas (OSINT, GEOINT, SOCMINT) + 16 utilitários 4u-Labs integrados, resumo contextual no hover, busca instantânea, favoritos JSON e privacidade 100% local | [Código](https://github.com/4u-Labs/osintlab) | [Acessar App](https://4u.ia.br/app/osintlab/) |
 | **CleanAI 4U** | Higienizador de Mídias Anti-Rastreamento IA, Removedor C2PA/EXIF, Bypass "Made with AI" & Raio-X | [Código](https://github.com/4u-Labs/cleanai) | [Acessar App](https://4u.ia.br/app/cleanai/) |
 | **MetaViewer Pro** | Auditoria Forense de Metadados, Higienizador de Arquivos (LGPD), Geolocalização em Mapa & Detecção de IA | [Código](https://github.com/4u-Labs/metadados) | [Acessar App](https://4u.ia.br/app/metadados/) |
 | **NuGov** | Extrato Interativo do Cartão Corporativo Presidencial (2003–2026) em Estilo Fintech Nubank | [Código](https://github.com/4u-Labs/nugov) | [Acessar App](https://4u.ia.br/app/nugov/) |
